@@ -1,0 +1,141 @@
+:root {
+  /* Color Palette */
+  --color-primary: #2C1810;     /* Deep chocolate brown */
+  --color-secondary: #C9A962;   /* Rich gold */
+  --color-accent: #F5F0E8;      /* Warm cream */
+  --color-bg-dark: #1A1A1A;     /* Near-black */
+  --color-text-light: #EFEDFB;  /* Off-white */
+  --color-text-dark: #2C1810;   /* Dark brown */
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --spacing-base: 1rem;
+  --spacing-lg: 3rem;
+  --spacing-xl: 6rem;
+  --spacing-xxl: 10rem;
+}
+
+/* Reset & Global */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-dark);
+  background-color: var(--color-accent);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Utility Classes */
+.bg-dark {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-light);
+}
+
+.bg-accent {
+  background-color: var(--color-accent);
+  color: var(--color-text-dark);
+}
+
+.text-gold {
+  color: var(--color-secondary);
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-padding {
+  padding: var(--spacing-xxl) 0;
+}
+
+/* Base button */
+.btn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.4s ease;
+  background: transparent;
+  color: inherit;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: transform, background-color, color;
+}
+
+.btn-primary {
+  background-color: var(--color-secondary);
+  color: var(--color-bg-dark);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent);
+  color: var(--color-secondary);
+  transform: translateY(-3px) scale(1.02) translateZ(0);
+}
+
+.btn-outline {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: var(--color-bg-dark);
+  transform: translateY(-3px) scale(1.02) translateZ(0);
+}
+
+/* Animation utilities */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s cubic-bezier(0.2, 0.8, 0.2, 1), transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.delay-1 { transition-delay: 0.2s; }
+.delay-2 { transition-delay: 0.4s; }

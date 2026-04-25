@@ -1,0 +1,74 @@
+.cta-section {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-light);
+  text-align: center;
+  padding: 8rem 0;
+  border-top: 1px solid rgba(245, 240, 232, 0.1);
+}
+
+.cta-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta-heading {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.cta-text {
+  font-size: 1.1rem;
+  color: #a8a09a;
+  margin-bottom: 3rem;
+}
+
+.cta-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+@media (min-width: 576px) {
+  .cta-form {
+    flex-direction: row;
+  }
+}
+
+.cta-input {
+  flex-grow: 1;
+  padding: 1rem 1.5rem;
+  background-color: transparent;
+  border: 1px solid rgba(245, 240, 232, 0.2);
+  color: var(--color-text-light);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.cta-input:focus {
+  border-color: var(--color-secondary);
+}
+
+.cta-input::placeholder {
+  color: rgba(245, 240, 232, 0.4);
+}
+
+.cta-btn {
+  background-color: var(--color-secondary);
+  color: var(--color-bg-dark);
+  padding: 1rem 2rem;
+  border: none;
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #d8b870;
+  transform: translateY(-2px);
+}

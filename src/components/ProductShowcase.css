@@ -1,0 +1,112 @@
+.products-section {
+  background-color: var(--color-accent);
+  text-align: center;
+}
+
+.products-header {
+  margin-bottom: 4rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(1, max-content);
+  justify-content: center;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(2, max-content);
+  }
+}
+
+@media (min-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(3, max-content);
+  }
+}
+
+.product-card {
+  width: 350px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.product-image-container {
+  width: 100%;
+  aspect-ratio: 1/1;
+  background-color: #e3dcd1;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.product-image-container::after {
+  content: '';
+  position: absolute;
+  top: 6px; left: 6px; right: 6px; bottom: 6px;
+  border: 1px solid var(--color-secondary);
+  opacity: 0;
+  transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  pointer-events: none;
+  z-index: 2;
+  will-change: top, left, right, bottom, opacity;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1) translateZ(0);
+  backface-visibility: hidden;
+  transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.08) translateZ(0);
+}
+
+.product-card:hover .product-image-container::after {
+  opacity: 1;
+  top: 14px; left: 14px; right: 14px; bottom: 14px;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.product-name {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  transition: color 0.3s ease;
+}
+
+.product-card:hover .product-name {
+  color: var(--color-secondary);
+}
+
+.products-footer {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.premium-note {
+  font-family: var(--font-body);
+  color: #a8a09a;
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.premium-price {
+  font-family: var(--font-heading);
+  color: var(--color-secondary);
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+}
