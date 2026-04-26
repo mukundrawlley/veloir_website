@@ -5,10 +5,12 @@ import FeaturesSection from './components/FeaturesSection';
 import ProductShowcase from './components/ProductShowcase';
 import CTASection from './components/CTASection';
 import Footer from './components/Footer';
+import ChocoFluid from './components/ChocoFluid';
 
 function App() {
   return (
     <>
+      <ChocoFluid />
       <HeroSection />
       <BrandStorySection />
       <FeaturesSection />

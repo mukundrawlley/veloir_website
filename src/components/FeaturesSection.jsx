@@ -19,7 +19,7 @@ const features = [
 
 const FeaturesSection = () => {
   return (
-    <section className="features-section section-padding">
+    <section className="features-section section-padding" data-fluid-theme="dark">
       <div className="container">
         <ScrollReveal>
           <h2 className="story-heading" style={{color: 'var(--color-text-light)'}}>The Pillars of Perfection</h2>

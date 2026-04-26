@@ -49,7 +49,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section ref={containerRef} className="hero-section">
+    <section ref={containerRef} className="hero-section" data-fluid-disabled="true" data-fluid-theme="dark">
       <div className="hero-video-container">
         <video
           ref={videoRef}

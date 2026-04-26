@@ -38,6 +38,27 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+#root {
+  position: relative;
+  isolation: isolate;
+}
+
+.choco-fluid-layer {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1;
+  background: transparent;
+}
+
+.hero-section,
+.hero-section * {
+  position: relative;
+  z-index: 20;
+}
+
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   font-weight: 400;
@@ -56,6 +77,8 @@ ul {
 img {
   max-width: 100%;
   display: block;
+  position: relative;
+  z-index: 25;
 }
 
 /* Utility Classes */

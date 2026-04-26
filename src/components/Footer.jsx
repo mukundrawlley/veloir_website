@@ -4,7 +4,7 @@ import ScrollReveal from './ScrollReveal';
 
 const Footer = () => {
   return (
-    <footer className="footer-section">
+    <footer className="footer-section" data-fluid-theme="dark">
       <div className="container">
         <ScrollReveal>
           <a href="#" className="footer-logo">Velour</a>

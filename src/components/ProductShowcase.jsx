@@ -13,7 +13,7 @@ const products = [
 
 const ProductShowcase = () => {
   return (
-    <section className="products-section section-padding" id="products">
+    <section className="products-section section-padding" id="products" data-fluid-theme="light">
       <div className="container">
         <ScrollReveal>
           <div className="products-header">

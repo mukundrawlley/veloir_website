@@ -4,7 +4,7 @@ import ScrollReveal from './ScrollReveal';
 
 const CTASection = () => {
   return (
-    <section className="cta-section">
+    <section className="cta-section" data-fluid-theme="dark">
       <div className="container cta-container">
         <ScrollReveal>
           <h2 className="cta-heading">Experience Velour</h2>

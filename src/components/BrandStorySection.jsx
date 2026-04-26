@@ -4,7 +4,7 @@ import ScrollReveal from './ScrollReveal';
 
 const BrandStorySection = () => {
   return (
-    <section className="story-section section-padding" id="story">
+    <section className="story-section section-padding" id="story" data-fluid-theme="light">
       <div className="container story-container">
         <ScrollReveal>
           <img src="/images/story-v2.png" alt="Artisan Cacao Story" className="story-image" />
